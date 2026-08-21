@@ -23,6 +23,13 @@ PowerDot Air lässt sich in Loxone einbinden – Luftwerte per UDP an den Minise
 
 ## Versionen / Changelog
 
+### v1.10.0 - 2026-08-21
+
+Automatisch aus git log erzeugt — fuer sauberen Changelog --notes-file nutzen.
+
+ee623ff v1.10.0: LVGL 9.3 statt 8.3.10
+
+
 ### v1.9.0-beta - 2026-08-04
 
 - Neu: Sprachumschaltung Deutsch/Englisch. In der Web-UI unter dem Reiter "Gerät/Device" die Sprache waehlen (nach Bestaetigung startet das Geraet kurz neu). Display UND die gesamte Web-Oberflaeche werden umgeschaltet.
