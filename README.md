@@ -25,15 +25,17 @@ PowerDot Air lässt sich in Loxone einbinden – Luftwerte per UDP an den Minise
 
 ### v1.10.0 - 2026-08-21
 
-## Deutlich fluessiger
+## Neue Zeichenbibliothek: LVGL 9.3
 
-Die Oberflaeche zeichnet spuerbar schneller — gemessen 36,7 ms je Vollbild, also
-rund 27 Bilder je Sekunde.
+Der PowerDot Air laeuft ab dieser Fassung auf LVGL 9.3.0 statt bisher 8.3.10.
+Das ist der Unterbau, der alles auf dem Display zeichnet. Der Wechsel bringt
+keine neuen Bedienelemente, sondern setzt das Geraet auf einen aktuell
+gepflegten Stand — die 8.3 stammt von 2023.
 
-Dahinter steckt ein Wechsel der Zeichenbibliothek von LVGL 8.3 auf 9.3 und eine
-Aenderung an deren Bogenzeichner: der bearbeitete bisher fuer jeden Ring das
-gesamte quadratische Umfeld, auch das leere Loch in der Mitte und die Bereiche,
-in denen gar kein Ring liegt. Jetzt wird nur noch der Ring selbst bearbeitet.
+Am Zeichner fuer Ringe ist eine Aenderung eingebaut: er bearbeitete fuer jeden
+Ring das gesamte quadratische Umfeld, auch das leere Loch in der Mitte und die
+Bereiche, in denen gar kein Ring liegt. Jetzt wird nur der Ring selbst
+bearbeitet.
 
 Am Air selbst war dafuer genau eine Zeile Anpassung noetig — die Arbeit steckt
 im gemeinsamen PowerDotCore.
