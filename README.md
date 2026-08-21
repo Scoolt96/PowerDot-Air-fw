@@ -25,9 +25,29 @@ PowerDot Air lässt sich in Loxone einbinden – Luftwerte per UDP an den Minise
 
 ### v1.10.0 - 2026-08-21
 
-Automatisch aus git log erzeugt — fuer sauberen Changelog --notes-file nutzen.
+## Deutlich fluessiger
 
-ee623ff v1.10.0: LVGL 9.3 statt 8.3.10
+Die Oberflaeche zeichnet spuerbar schneller — gemessen 36,7 ms je Vollbild, also
+rund 27 Bilder je Sekunde.
+
+Dahinter steckt ein Wechsel der Zeichenbibliothek von LVGL 8.3 auf 9.3 und eine
+Aenderung an deren Bogenzeichner: der bearbeitete bisher fuer jeden Ring das
+gesamte quadratische Umfeld, auch das leere Loch in der Mitte und die Bereiche,
+in denen gar kein Ring liegt. Jetzt wird nur noch der Ring selbst bearbeitet.
+
+Am Air selbst war dafuer genau eine Zeile Anpassung noetig — die Arbeit steckt
+im gemeinsamen PowerDotCore.
+
+## Gleicher Stand wie der 146
+
+Der Air lief bisher auf PowerDotCore v0.22.0, der 146 seit dem 15.08. auf v0.23.
+Beide stehen jetzt auf **v0.24.0**. Damit kennt der Air unter anderem die
+Einstellung, welche Seiten in der Web-Oberflaeche gezeigt werden, die dem 146 mit
+seiner Fassung 3.1.0 dazugekommen war.
+
+## Hinweis
+
+Von 1.9.0-beta auf 1.10.0 — der Beta-Zusatz faellt weg.
 
 
 ### v1.9.0-beta - 2026-08-04
