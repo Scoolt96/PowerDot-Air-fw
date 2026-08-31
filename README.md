@@ -23,6 +23,39 @@ PowerDot Air lässt sich in Loxone einbinden – Luftwerte per UDP an den Minise
 
 ## Versionen / Changelog
 
+### v1.11.0 - 2026-08-31
+
+## Behoben
+
+- **Home Assistant schrieb bei jeder Nachricht eine Warnung ins Log**, wenn ein
+  Messwert angemeldet ist, aber gerade keinen Wert liefert — beim Air betrifft
+  das VOC- und NOx-Index während der Aufwärmzeit des Sensors. Der Wert steht
+  jetzt als „unbekannt" da, statt eine Warnung auszulösen.
+- **Die Auswahl unter „Aktive Seiten" ging bei Stromausfall verloren**, wenn die
+  einzige eingeschaltete Seite beim Start noch keinen Wert hatte. Die Auswahl
+  bleibt jetzt erhalten.
+
+  Achtung: bei betroffenen Geräten ist die alte Auswahl bereits überschrieben —
+  nach dem Update einmal neu setzen.
+
+## Neu
+
+- **Systemkarte auf der Startseite ist zugeklappt.** Ein roter Punkt am
+  Kartentitel zeigt an, wenn der Sensor nicht liefert.
+- **Die Weboberfläche kommt aus der gemeinsamen Bibliothek** — Startseite,
+  Einstellungen, Anleitung, Gewichtung und Alarme sehen auf allen Geräten gleich
+  aus. Die Alarm- und Gewichtungsseiten haben dabei die gemeinsame Farbwelt
+  übernommen.
+- Regler sehen jetzt auch in Firefox richtig aus.
+
+## Intern
+
+- Der Firmenname steht an einer Stelle und ist bis zur Umbenennung ein
+  Platzhalter.
+- Eine tote Seite (`/desktop`, 125 Zeilen) entfernt — sie kam längst aus der
+  Bibliothek.
+
+
 ### v1.10.0 - 2026-08-21
 
 ## Neue Zeichenbibliothek: LVGL 9.3
