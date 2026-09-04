@@ -11,7 +11,7 @@ in einer eingebauten **Web-Oberfläche** und direkt in **Home Assistant** an.
 > (kompilierte `.bin`-Dateien) für das Over-the-Air-Update. Der Quellcode der Firmware
 > ist **proprietär** und nicht Teil dieses Repos.
 
-🛒 **Gerät & Infos:** [servicepoint.st](https://servicepoint.st)
+🛒 **Gerät & Infos:** [energynexus.at](https://energynexus.at)
 
 ---
 
@@ -345,4 +345,17 @@ Sauber gefügtes Gehäuse aus wenigen Teilen (geschraubt, kein Kleben) – STLs 
 
 - Die **Firmware ist proprietär**; dieses Repo veröffentlicht nur die kompilierten
   OTA-`.bin`-Assets. Kein Nachbau, keine Weitergabe des Firmware-Images.
-- Gerät, Preis und Support: **[servicepoint.st](https://servicepoint.st)**.
+- Gerät, Preis und Support: **[energynexus.at](https://energynexus.at)**.
+
+---
+
+## Lizenz und Nutzung
+
+Copyright © 2026 EnergyNexus. Alle Rechte vorbehalten.
+
+Erlaubt ist das Herunterladen der Firmware und das Aufspielen auf ein **eigenes, echtes
+PowerDot-Gerät**. Nicht erlaubt sind Weitergabe, Bereitstellung an anderer Stelle,
+Verkauf, Nutzung auf anderer Hardware sowie Zurückentwickeln oder Verändern der Firmware.
+Die Dateien werden ohne Gewährleistung bereitgestellt.
+
+Vollständiger Wortlaut: **[LICENSE](LICENSE)**.
