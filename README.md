@@ -23,6 +23,33 @@ PowerDot Air lässt sich in Loxone einbinden – Luftwerte per UDP an den Minise
 
 ## Versionen / Changelog
 
+### v1.13.0 - 2026-09-11
+
+**Einstellungen, die dem Air gefehlt haben**
+
+Der Air fuehrt denselben Logger und dieselbe Drehungs-Steuerung wie der PowerDot 146,
+hatte dafuer aber nie eine Bedienung in der Weboberflaeche. Das ist jetzt nachgezogen:
+
+- **Neuer Reiter "Verlauf"** — Aufzeichnung ein/aus, Anzahl der gespeicherten
+  Datensaetze, freier Speicher und der CSV-Download an einer Stelle.
+- **Auto-Drehung** unter Anzeige -> Display. Ohne erkannten Lagesensor ist der
+  Schalter gesperrt und wird gar nicht erst mitgesendet.
+- **Graph-Knopf je Seite** unter "Aktive Seiten": blendet den Hintergrund-Trend
+  dieser Seite am Geraet ein und aus. Die Uebersicht hat keinen — sie zeigt ihr
+  eigenes Diagramm, nicht einen Trend im Hintergrund.
+- **Web-Knopf je Seite**: bestimmt, ob die Messwerte dieser Seite auf der
+  Web-Hauptseite erscheinen. Vorgabe bleibt "an", es verschwindet also nichts.
+
+Alle vier Schalter spiegeln sich zwischen Geraet und Weboberflaeche und liegen im
+selben Speicher wie beim 146 — wer spaeter Geraete vergleicht, findet dieselben
+Werte an denselben Stellen.
+
+**Zahlen zaehlen statt springen**
+
+Messwerte laufen beim Wechsel auf ihren neuen Stand zu, statt umzuspringen. Uebernommen
+vom ViewDot 700.
+
+
 ### v1.12.0 - 2026-09-02
 
 **Neuer Update-Weg.** Das Gerät holt Updates ab sofort über energynexus.at statt
